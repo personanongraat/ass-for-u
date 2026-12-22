@@ -43,7 +43,7 @@ function saveData() {
   const buyPrice = parseFloat(buyPriceInput.value);
 
   if (isNaN(amount) || isNaN(buyPrice)) {
-    alert("Заполните поля");
+    alert("Заполните уляля");
     return;
   }
   const data = {
